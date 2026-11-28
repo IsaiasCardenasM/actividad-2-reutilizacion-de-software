@@ -41,16 +41,16 @@ public class Main {
 
     /** Simulación automática con noticias de ejemplo. */
     private static void modoDemo(AgenciaNoticias agencia, Reportero[] reporteros, Observador app) {
-        reporteros[0].enviarNoticia("La bolsa ha caido");
+        reporteros[0].enviarNoticia("La bolsa ha caído");
         reporteros[2].enviarNoticia("El Real Madrid de nuevo gana la Champions");
         reporteros[1].enviarNoticia("El Gobierno aprueba una nueva ley de teletrabajo");
         reporteros[3].enviarNoticia("Lluvias intensas obligan a cortar la autopista");
 
         // Baja dinámica: la app móvil cancela su suscripción y deja de recibir noticias
         System.out.println();
-        System.out.println(">>> La App movil cancela su suscripcion <<<");
+        System.out.println(">>> La App móvil cancela su suscripción <<<");
         agencia.eliminarObservador(app);
-        reporteros[0].enviarNoticia("El euro se estabiliza tras la jornada bursatil");
+        reporteros[0].enviarNoticia("El euro se estabiliza tras la jornada bursátil");
     }
 
     /** Entrada por teclado: se elige el reportero y se escribe el titular. */
@@ -69,11 +69,11 @@ public class Main {
             try {
                 indice = Integer.parseInt(opcion);
             } catch (NumberFormatException e) {
-                System.out.println("Opcion no valida.");
+                System.out.println("Opción no válida.");
                 continue;
             }
             if (indice < 1 || indice > reporteros.length) {
-                System.out.println("Opcion no valida.");
+                System.out.println("Opción no válida.");
                 continue;
             }
             System.out.print("Titular: ");
@@ -82,6 +82,6 @@ public class Main {
             }
             reporteros[indice - 1].enviarNoticia(teclado.nextLine().trim());
         }
-        System.out.println("Fin de la simulacion.");
+        System.out.println("Fin de la simulación.");
     }
 }
