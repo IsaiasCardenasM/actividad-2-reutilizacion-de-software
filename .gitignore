@@ -1,0 +1,30 @@
+# Java build output
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# NetBeans
+/build/
+/dist/
+/nbproject/private/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Visual Studio Code
+.vscode/
+
+# Operating systems
+.DS_Store
+Thumbs.db
